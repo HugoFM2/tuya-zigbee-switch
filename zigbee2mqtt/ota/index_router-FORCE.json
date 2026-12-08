@@ -1,16 +1,30 @@
 [
   {
-    "fileName": "tlc_switch-1.1.3-efd886ed-forced.zigbee",
+    "fileName": "tlc_switch-1.1.3-f83a8b63-forced.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 182226,
-    "url": "https://github.com/HugoFM2/tuya-zigbee-switch/raw/f4a74eaf29cf60fc8f37c492a1bca5d773df3861/bin/router/SWITCH_NOVADIGITAL_SA3_TS0003/tlc_switch-1.1.3-efd886ed-forced.zigbee",
+    "fileSize": 182242,
+    "url": "https://github.com/HugoFM2/tuya-zigbee-switch/raw/refs/heads/nova-sa3_build/bin/router/SWITCH_NOVADIGITAL_SA3_TS0003/tlc_switch-1.1.3-f83a8b63-forced.zigbee",
     "imageType": 47119,
     "manufacturerCode": 4417,
-    "sha512": "e670d2b28178f369294ba3f6e860bb74092a7873880f69a069cb51f84f978b36dc7b0fc2283bd16cf2a21062f8331567a11b5cda212ab489359b6e34911a739e",
+    "sha512": "e3ee6172d7de69d986bf8da471e63f3c66285e7a0a3e260415b8dfd4c870db16d47b7780f3422d9d7a18021970ae531bf4c7221b29094e891d10405f87ee56b6",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3210_aracgljk",
       "aracgljk"
+    ]
+  },
+  {
+    "fileName": "tlc_switch-1.1.3-f83a8b63-forced.zigbee",
+    "fileVersion": 4294967295,
+    "fileSize": 190970,
+    "url": "https://github.com/HugoFM2/tuya-zigbee-switch/raw/refs/heads/nova-sa3_build/bin/router/SWITCH_ZEMISMART_ZM_L03E_TS0003/tlc_switch-1.1.3-f83a8b63-forced.zigbee",
+    "imageType": 47120,
+    "manufacturerCode": 4169,
+    "sha512": "aba07c7b1493e171265edf768c944034eb7ba4bcac104d50d404fddfede88382b744a83f4dfd75189ff88251f1a8613a3b3fa5f7f4526ad163206c1d5755dbb6",
+    "otaHeaderString": "Custom zigbee firmware\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+    "manufacturerName": [
+      "_TZ3000_empogkya",
+      "empogkya"
     ]
   }
 ]

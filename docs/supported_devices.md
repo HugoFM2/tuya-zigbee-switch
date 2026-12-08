@@ -42,5 +42,6 @@ Support new devices: [contribute/porting.md](/docs/contribute/porting.md)
 | 🚧 | 📦 | 💡 | ⚡️ | 📲 |  🏭  | Zb&nbsp;Manufacturer <br> Zb&nbsp;Model | Name <br> Z2M&nbsp;page&nbsp;🔗 | Store | Threads | Status |
 | -- | -- | -- | -- | -- | :--: | :-------------------------------------- | :------------------------------ | ----: | ------: | :----- |
 | 🟧 | ✔️ | 🇸 | 🔌 | 🛜 | **TL** | `_TZ3210_aracgljk` <br> `TS0003` | [Nova Digital SA-3 (Safira 3-gang)](https://www.zigbee2mqtt.io/devices/NFZB-03.html) |   |   | Pinout from firmware dump, matches Milfra TS0003; testing on hardware | 
+| 🟧 | ✔️ | 🇸 | 🔌 | ➿ | **SL** | `_TZ3000_empogkya` <br> `TS0003` | [Zemismart ZM-L03E-Z 3-gang (ZS3L)](https://www.zigbee2mqtt.io/devices/ZM-L03E-Z.html) |   |   | Pinout from stock dump + live SWD check; flashing by wire | 
 
 Data from [`device_db.yaml`](/device_db.yaml)
