@@ -44,3 +44,38 @@ SWITCH_NOVADIGITAL_SA3_TS0003:
   info: Pinout from firmware dump, matches Milfra TS0003; testing on hardware
   threads: null
   store: null
+SWITCH_ZEMISMART_ZM_L03E_TS0003:
+  # Two independent ZS3L modules on one board (6-gang plate = 2x this device).
+  # Pinout from the Tuya config in USERDATA (0x0FE00140) of a stock dump:
+  #   bt1:11 bt2:7 bt3:9 (lv 0) / rl1:10 rl2:1 rl3:4 (lv 1) / netled1:6 (lv 1)
+  #   Tuya EFR32MG21 pin index = position in the chip GPIO list
+  #   (PA0=1..PA6=7, PB0=8, PB1=9, PC0=10..PC5=15, PD0=16..), cross-checked
+  #   with SWITCH_PSMART_SL_TS0003 and REMOTE_TUYA_TS0044 factory dumps.
+  # Confirmed live over SWD: PC1->PC0, PA6->PA0, PB1->PA3; only outputs are PA0/PA3/PA5/PC0.
+  # Channel LEDs follow the relay lines in hardware (no indicator pins).
+  human_name: Zemismart ZM-L03E-Z 3-gang (ZS3L)
+  category: switch
+  power: mains
+  neutral: required
+  output: relay
+  device_type: router
+  stock_model_name: TS0003
+  stock_manufacturer_name: _TZ3000_empogkya
+  stock_converter_manufacturer: Zemismart
+  stock_converter_model: ZM-L03E-Z
+  override_z2m_device: ZM-L03E-Z
+  tuya_module: ZS3L
+  mcu_family: Silabs
+  mcu: EFR32MG21A020F768IM32
+  config_str: empogkya;TS0003-ZM-L03E;LA5;SC1u;RC0;SA6u;RA0;SB1u;RA3;M;
+  alt_config_str: null
+  old_manufacturer_names: null
+  old_zb_models: null
+  stock_manufacturer_id: null # Silabs: conversion by wire only
+  stock_image_type: null
+  firmware_image_type: 47120
+  build: yes
+  status: in_progress
+  info: Pinout from stock dump + live SWD check; flashing by wire
+  threads: null
+  store: null
